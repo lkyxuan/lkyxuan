@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" width="440" height="150" role="img" aria-label="kiki: Personal AI assistant that lives on an always-on Mac mini. One inbox, many specialist agents.">
+<rect width="440" height="150" rx="12" fill="#0A0A0A"/>
+<rect x="0" y="0" width="5" height="150" rx="2" fill="#5DCAA5"/>
+<text x="24" y="36" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" text-anchor="start">kiki</text>
+<text x="420" y="36" fill="#5DCAA5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" text-anchor="end" letter-spacing="1">AGENT</text>
+<text x="24" y="68" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" text-anchor="start">Personal AI assistant that lives on an always-on Mac</text>
+<text x="24" y="87" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" text-anchor="start">mini. One inbox, many specialist agents.</text>
+<text x="24" y="132" fill="#5DCAA5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">TypeScript · macOS</text>
+</svg>

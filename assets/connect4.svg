@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 532" width="520" height="532" role="img" aria-label="Connect Four board. red to move · move 1.">
+<rect width="520" height="532" rx="14" fill="#0A0A0A"/>
+<text x="36" y="44" fill="#FF5D8F" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700">red to move · move 1</text>
+<text x="36" y="70" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">games played: 0 · players: 0</text>
+<text x="68.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">1</text>
+<circle cx="68.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="68.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="68.0" cy="252.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="68.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="68.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="68.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
+<text x="132.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">2</text>
+<circle cx="132.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="132.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="132.0" cy="252.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="132.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="132.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="132.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
+<text x="196.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">3</text>
+<circle cx="196.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="196.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="196.0" cy="252.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="196.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="196.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="196.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
+<text x="260.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">4</text>
+<circle cx="260.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="260.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="260.0" cy="252.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="260.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="260.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="260.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
+<text x="324.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">5</text>
+<circle cx="324.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="324.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="324.0" cy="252.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="324.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="324.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="324.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
+<text x="388.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">6</text>
+<circle cx="388.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="388.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="388.0" cy="252.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="388.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="388.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="388.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
+<text x="452.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">7</text>
+<circle cx="452.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="452.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="452.0" cy="252.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="452.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="452.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="452.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
+<text x="36" y="510" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">click a column below to drop a piece · anyone can play</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 504" width="900" height="504" role="img" aria-label="Career timeline from 2020: co-founded CEDGE DAO, LOONG Network, Sundial and Astropia; GP at Cyberight Capital since 2021; research partner at Kaito in 2024; building AI agent tools since 2026.">
+<rect width="900" height="504" rx="14" fill="#0A0A0A"/>
+<text x="36" y="48" fill="#5DCAA5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" text-anchor="start">$</text>
+<text x="54" y="48" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="400" text-anchor="start">git log --since=2020 --career</text>
+<text x="36" y="78" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">orange = co-founded · purple = investing · blue = research &amp; ops · green = building</text>
+<line x1="320.0" x2="320.0" y1="96" y2="456" stroke="#232320"/>
+<text x="324.0" y="474" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">2020</text>
+<line x1="398.3" x2="398.3" y1="96" y2="456" stroke="#232320"/>
+<text x="402.27338129496354" y="474" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">2021</text>
+<line x1="476.5" x2="476.5" y1="96" y2="456" stroke="#232320"/>
+<text x="480.546762589927" y="474" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">2022</text>
+<line x1="554.8" x2="554.8" y1="96" y2="456" stroke="#232320"/>
+<text x="558.8201438848905" y="474" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">2023</text>
+<line x1="633.1" x2="633.1" y1="96" y2="456" stroke="#232320"/>
+<text x="637.093525179854" y="474" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">2024</text>
+<line x1="711.4" x2="711.4" y1="96" y2="456" stroke="#232320"/>
+<text x="715.3669064748176" y="474" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">2025</text>
+<line x1="789.6" x2="789.6" y1="96" y2="456" stroke="#232320"/>
+<text x="793.640287769781" y="474" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">2026</text>
+<text x="36" y="119" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Blockpower Capital</text>
+<text x="198.79999999999998" y="119" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">project lead</text>
+<rect x="345.8" y="107" width="58.7" height="16" rx="4" fill="#4FB3FF" opacity=".9"/>
+<text x="36" y="149" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Apifiny</text>
+<text x="104.19999999999999" y="149" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">marketing director</text>
+<rect x="372.4" y="137" width="12.5" height="16" rx="4" fill="#4FB3FF" opacity=".9"/>
+<text x="36" y="179" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">CEDGE DAO</text>
+<text x="121.39999999999999" y="179" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">co-founder</text>
+<rect x="372.4" y="167" width="266.9" height="16" rx="4" fill="#F2A65A" opacity=".9"/>
+<text x="36" y="209" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">LOONG Network</text>
+<text x="155.8" y="209" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">co-founder</text>
+<rect x="378.7" y="197" width="65.0" height="16" rx="4" fill="#F2A65A" opacity=".9"/>
+<text x="36" y="239" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Flow</text>
+<text x="78.4" y="239" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">ambassador</text>
+<rect x="385.0" y="227" width="19.6" height="16" rx="4" fill="#4FB3FF" opacity=".9"/>
+<text x="36" y="269" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Cyberight Capital</text>
+<text x="190.2" y="269" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">GP &amp; founder</text>
+<rect x="398.3" y="257" width="465.7" height="16" rx="4" fill="#B08CFF" opacity=".9"/>
+<circle cx="864.0" cy="265" r="4" fill="#B08CFF"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="36" y="299" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Sundial</text>
+<text x="104.19999999999999" y="299" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">co-founder</text>
+<rect x="404.5" y="287" width="39.1" height="16" rx="4" fill="#F2A65A" opacity=".9"/>
+<text x="36" y="329" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Astropia</text>
+<text x="112.8" y="329" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">co-founder</text>
+<rect x="411.6" y="317" width="32.1" height="16" rx="4" fill="#F2A65A" opacity=".9"/>
+<text x="36" y="359" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Kaito</text>
+<text x="87.0" y="359" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">research partner</text>
+<rect x="633.1" y="347" width="19.6" height="16" rx="4" fill="#4FB3FF" opacity=".9"/>
+<text x="36" y="389" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Claude Code tooling</text>
+<text x="207.4" y="389" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">builder</text>
+<rect x="789.6" y="377" width="74.4" height="16" rx="4" fill="#5DCAA5" opacity=".9"/>
+<circle cx="864.0" cy="385" r="4" fill="#5DCAA5"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="36" y="419" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start">Kiki</text>
+<text x="78.4" y="419" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start">builder</text>
+<rect x="854.6" y="407" width="9.4" height="16" rx="4" fill="#5DCAA5" opacity=".9"/>
+<circle cx="864.0" cy="415" r="4" fill="#5DCAA5"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="864" y="474" fill="#5DCAA5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end">now</text>
+</svg>

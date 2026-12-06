@@ -1,0 +1,46 @@
+name: Connect Four
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# One move at a time, in the order the issues came in.
+concurrency:
+  group: connect4
+  cancel-in-progress: false
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'c4|drop|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Play
+        id: play
+        env:
+          TITLE: ${{ github.event.issue.title }}
+          USER_LOGIN: ${{ github.event.issue.user.login }}
+        run: |
+          col="${TITLE##*|}"
+          [[ "$col" =~ ^[0-9]+$ ]] || col=0
+          echo "result=$(python3 connect4.py move "$col" "$USER_LOGIN")" >> "$GITHUB_OUTPUT"
+      - name: Publish
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add game.json assets/connect4.svg README.md
+          git diff --cached --quiet && exit 0
+          git commit -q -m "connect4: move by ${{ github.event.issue.user.login }}"
+          git push -q
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RESULT: ${{ steps.play.outputs.result }}
+        run: |
+          gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }} \
+            -c "$RESULT [Back to the board](https://github.com/${{ github.repository }}#play-me-connect-four)"

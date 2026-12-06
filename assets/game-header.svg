@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="900" height="70" role="img" aria-label="PLAY ME: CONNECT FOUR">
+<rect width="900" height="70" rx="14" fill="#0A0A0A"/>
+<text x="36" y="30" fill="#5DCAA5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" text-anchor="start">$</text>
+<text x="54" y="30" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="400" text-anchor="start">./connect4 --players=everyone</text>
+<text x="36" y="56" fill="#4FB3FF" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" text-anchor="start">PLAY ME: CONNECT FOUR</text>
+</svg>

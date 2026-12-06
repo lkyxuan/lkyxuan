@@ -96,7 +96,7 @@ def svg(s):
 def block(s):
     v = len(s["moves"]) + 100 * s["games"]
     links = " · ".join(
-        f'[**{c}**](https://github.com/{REPO}/issues/new?title={quote(f"c4|drop|{c}")}&body={quote("Just press Submit. The board updates in about a minute.")})'
+        f'<a href="https://github.com/{REPO}/issues/new?title={quote(f"c4|drop|{c}")}&amp;body={quote("Just press Submit. The board updates in about a minute.")}"><b>&nbsp;{c}&nbsp;</b></a>'
         for c in range(1, COLS + 1))
     recent = ", ".join(f"@{u} → {c}" for u, c, _ in s["moves"][-5:][::-1]) or "no moves yet. Be the first."
     top = sorted(s["players"].items(), key=lambda kv: -kv[1])[:5]

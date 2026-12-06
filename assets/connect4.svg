@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 532" width="520" height="532" role="img" aria-label="Connect Four board. red to move · move 1.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 532" width="520" height="532" role="img" aria-label="Connect Four board. yellow to move · move 2.">
 <rect width="520" height="532" rx="14" fill="#0A0A0A"/>
-<text x="36" y="44" fill="#FF5D8F" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700">red to move · move 1</text>
-<text x="36" y="70" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">games played: 0 · players: 0</text>
+<text x="36" y="44" fill="#E8D44D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700">yellow to move · move 2</text>
+<text x="36" y="70" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">games played: 0 · players: 1</text>
 <text x="68.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">1</text>
 <circle cx="68.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
 <circle cx="68.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
@@ -23,13 +23,13 @@
 <circle cx="196.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
 <circle cx="196.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
 <circle cx="196.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
-<text x="260.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">4</text>
+<text x="260.0" y="86" text-anchor="middle" fill="#EDEDE6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">4</text>
 <circle cx="260.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
 <circle cx="260.0" cy="188.0" r="26.0" fill="#1C1C1A"/>
 <circle cx="260.0" cy="252.0" r="26.0" fill="#1C1C1A"/>
 <circle cx="260.0" cy="316.0" r="26.0" fill="#1C1C1A"/>
 <circle cx="260.0" cy="380.0" r="26.0" fill="#1C1C1A"/>
-<circle cx="260.0" cy="444.0" r="26.0" fill="#1C1C1A"/>
+<circle cx="260.0" cy="444.0" r="26.0" fill="#FF5D8F"/>
 <text x="324.0" y="86" text-anchor="middle" fill="#6E6E68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">5</text>
 <circle cx="324.0" cy="124.0" r="26.0" fill="#1C1C1A"/>
 <circle cx="324.0" cy="188.0" r="26.0" fill="#1C1C1A"/>

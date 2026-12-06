@@ -37,11 +37,11 @@
 Everyone plays the same board. Click a column, press Submit on the issue that opens, and a bot drops your piece in about a minute.
 
 <!-- c4:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/lkyxuan/lkyxuan/main/assets/connect4.svg?v=0" alt="Connect Four board" width="520"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lkyxuan/lkyxuan/main/assets/connect4.svg?v=1" alt="Connect Four board" width="520"></p>
 
 <p align="center">drop in column: [**1**](https://github.com/lkyxuan/lkyxuan/issues/new?title=c4%7Cdrop%7C1&body=Just%20press%20Submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [**2**](https://github.com/lkyxuan/lkyxuan/issues/new?title=c4%7Cdrop%7C2&body=Just%20press%20Submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [**3**](https://github.com/lkyxuan/lkyxuan/issues/new?title=c4%7Cdrop%7C3&body=Just%20press%20Submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [**4**](https://github.com/lkyxuan/lkyxuan/issues/new?title=c4%7Cdrop%7C4&body=Just%20press%20Submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [**5**](https://github.com/lkyxuan/lkyxuan/issues/new?title=c4%7Cdrop%7C5&body=Just%20press%20Submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [**6**](https://github.com/lkyxuan/lkyxuan/issues/new?title=c4%7Cdrop%7C6&body=Just%20press%20Submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [**7**](https://github.com/lkyxuan/lkyxuan/issues/new?title=c4%7Cdrop%7C7&body=Just%20press%20Submit.%20The%20board%20updates%20in%20about%20a%20minute.)</p>
 
-<p align="center"><sub>last moves: no moves yet. Be the first.<br>most moves: nobody yet</sub></p>
+<p align="center"><sub>last moves: @lkyxuan → 4<br>most moves: @lkyxuan (1)</sub></p>
 <!-- c4:end -->
 
 <img src="https://raw.githubusercontent.com/lkyxuan/lkyxuan/main/assets/writing-header.svg" alt="Essays, talks, feed" width="100%">
